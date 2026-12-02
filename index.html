@@ -10,7 +10,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* ===== Design tokens — تم بسکتبالی: سفید / نارنجی / مشکی ===== */
 :root{
   --background:#ffffff; --foreground:#0a0a0a;
   --card:#ffffff; --card-fg:#0a0a0a;
@@ -69,7 +68,6 @@ a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--focus-soft);outline-offset:1px}
 [hidden]{display:none !important}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-/* ===== App shell ===== */
 .shell{display:flex;min-height:100vh;flex-direction:column;background:var(--shell-bg)}
 .app-header{position:sticky;top:0;z-index:40;border-bottom:1px solid var(--border);
   background:var(--header-bg);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
@@ -77,7 +75,7 @@ a{color:inherit;text-decoration:none}
   justify-content:space-between;gap:.75rem;padding:.75rem 1rem}
 .header-brand{display:flex;align-items:center;gap:.75rem}
 .header-logo{display:flex;height:2.75rem;width:2.75rem;align-items:center;justify-content:center;
-  border-radius:1rem;background:var(--dark);color:var(--primary);box-shadow:var(--shadow-sm);flex:none;
+  border-radius:1rem;background:var(--dark);color:var(--primary);flex:none;
   box-shadow:0 2px 8px rgb(234 88 12 / .25), var(--shadow-sm)}
 .header-logo svg{width:1.5rem;height:1.5rem}
 .header-title{font-size:1.25rem;font-weight:800;line-height:1.25}
@@ -89,7 +87,6 @@ a{color:inherit;text-decoration:none}
 .footer-inner{margin-inline:auto;width:100%;max-width:80rem;padding:0 1rem;text-align:center;
   font-size:.75rem;display:flex;flex-direction:column;gap:.35rem}
 .footer-inner b{color:#FDBA74}
-/* ===== Ticker (مشکی / نارنجی) ===== */
 .ticker{background:var(--ticker-bg);color:#fff;height:2.25rem;display:flex;align-items:stretch;overflow:hidden}
 .tk-label{display:flex;align-items:center;gap:.5rem;padding:0 .9rem;flex:none;background:var(--primary);
   font-weight:700;font-size:.75rem}
@@ -103,7 +100,6 @@ a{color:inherit;text-decoration:none}
 .tk-dot{height:.4rem;width:.4rem;border-radius:999px;flex:none;background:#fff;opacity:.6}
 .tk-dot.g{background:#fbbf24}.tk-dot.e{background:#FB923C}
 .tk-clock{display:flex;align-items:center;padding:0 .9rem;flex:none;font-size:.8125rem;color:#FDBA74;border-inline-start:1px solid rgb(255 255 255 / .15)}
-/* ===== Buttons ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;white-space:nowrap;border-radius:calc(var(--radius) - 2px);
   font-size:.875rem;font-weight:500;transition:all .15s;height:2.25rem;padding:.25rem 1rem;box-shadow:var(--shadow-sm);flex:none}
 .btn svg{width:1rem;height:1rem;flex:none;pointer-events:none}
@@ -130,7 +126,6 @@ a{color:inherit;text-decoration:none}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 @keyframes zoomIn{from{opacity:0;transform:translate(-50%,-50%) scale(.96)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
 @keyframes slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-/* ===== Cards ===== */
 .card{border-radius:calc(var(--radius) + 4px);border:1px solid var(--border);background:var(--card);
   color:var(--card-fg);box-shadow:var(--shadow-sm)}
 .card-header{padding:1.5rem;display:flex;flex-direction:column;gap:.375rem}
@@ -143,7 +138,6 @@ a{color:inherit;text-decoration:none}
 .card-content{padding:1.5rem}
 .card-content.pt0{padding-top:0}
 .card.h-fit{height:fit-content}
-/* ===== Badges ===== */
 .badge{display:inline-flex;align-items:center;gap:.25rem;border-radius:calc(var(--radius) - 4px);padding:.125rem .5rem;
   font-size:.75rem;font-weight:600;width:fit-content;white-space:nowrap;transition:all .15s}
 .badge svg{width:.75rem;height:.75rem}
@@ -156,7 +150,6 @@ a{color:inherit;text-decoration:none}
 .badge-amber{background:rgb(245 158 11 / .9);color:#fff;border:1px solid transparent}
 .badge-rose{border:1px solid rgb(225 29 72 / .4);color:#e11d48}
 .badge-aoq{background:var(--aoq-bg);color:var(--aoq-fg);border-radius:999px;font-size:10px;font-weight:700;padding:.125rem .5rem}
-/* ===== Tabs ===== */
 .tabs-list{background:var(--dark);color:#d4d4d4;display:flex;width:100%;flex-wrap:wrap;justify-content:center;
   align-items:center;border-radius:calc(var(--radius) - 2px);padding:.25rem;min-height:2.25rem;text-align:center;margin-bottom:1rem}
 .tabs-trigger{display:inline-flex;align-items:center;justify-content:center;gap:.375rem;white-space:nowrap;border-radius:calc(var(--radius) - 4px);
@@ -172,7 +165,6 @@ a{color:inherit;text-decoration:none}
 .sub-tab svg{width:1rem;height:1rem;flex:none}
 .sub-tab:hover{color:var(--foreground)}
 .sub-tab.active{background:var(--card);color:var(--card-fg);font-weight:700;box-shadow:var(--shadow-sm)}
-/* ===== Tables ===== */
 .tblwrap{overflow-x:auto;border-radius:calc(var(--radius) - 2px);border:1px solid var(--border)}
 table.data{width:100%;border-collapse:collapse;font-size:.875rem}
 table.data thead tr{border-bottom:1px solid var(--border)}
@@ -205,10 +197,8 @@ table.data td.center{text-align:center}
 .legend .dot{display:inline-block;height:.75rem;width:.75rem;border-radius:999px;flex:none}
 .team-cell{display:flex;align-items:center;gap:.5rem}
 .team-cell .tname{font-weight:600}
-/* ===== Team logo ===== */
 .team-logo{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700;color:#fff;
   user-select:none;flex:none;overflow:hidden;box-shadow:inset 0 0 0 1.5px rgb(255 255 255 / .35)}
-/* ===== Forms ===== */
 .field{display:flex;flex-direction:column;gap:.5rem}
 .label{font-size:.875rem;font-weight:500}
 .input{display:flex;height:2.25rem;width:100%;border-radius:calc(var(--radius) - 2px);border:1px solid var(--input);
@@ -230,12 +220,10 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .hint{font-size:.75rem;color:var(--muted-fg)}
 .ck-label{display:flex;cursor:pointer;align-items:center;gap:.375rem;font-size:.8125rem}
 .ck-label input{width:1rem;height:1rem;accent-color:var(--primary);cursor:pointer}
-/* ===== Empty ===== */
 .empty{padding:2.5rem 0;text-align:center;font-size:.875rem;color:var(--muted-fg)}
 .empty .empty-ic{margin-inline:auto;margin-bottom:.75rem;height:2.5rem;width:2.5rem;opacity:.3;color:var(--foreground)}
 .empty .empty-ic svg{width:2.5rem;height:2.5rem}
 .empty.dashed{border:1px dashed var(--border);border-radius:calc(var(--radius) + 4px)}
-/* ===== Match rows ===== */
 .match-btn{width:100%;border-radius:calc(var(--radius) + 4px);border:1px solid var(--border);background:var(--card);
   padding:.75rem;text-align:right;transition:background .15s;display:block}
 @media(min-width:640px){.match-btn{padding:1rem}}
@@ -257,7 +245,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .stack{display:flex;flex-direction:column;gap:.5rem}
 .stack-2{display:flex;flex-direction:column;gap:1rem}
 .badges-row{display:flex;flex-wrap:wrap;gap:.5rem}
-/* ===== Hero match / countdown ===== */
 .hero-match{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
   border-radius:calc(var(--radius) + 4px);border:1px solid var(--border);background:var(--soft-20);padding:1.25rem}
 .hm-side{display:flex;flex:1;min-width:8rem;flex-direction:column;align-items:center;gap:.5rem;text-align:center}
@@ -271,7 +258,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
   background:var(--card);min-width:3.5rem;padding:.375rem .25rem}
 .cd-cell b{font-size:1.25rem;font-weight:800;line-height:1.4;color:var(--primary)}
 .cd-cell span{font-size:10px;color:var(--muted-fg)}
-/* ===== Tiles ===== */
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
 @media(min-width:640px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .tile{display:flex;align-items:center;gap:.625rem;border-radius:calc(var(--radius) - 2px);border:1px solid var(--border);background:var(--soft-30);padding:.625rem}
@@ -280,7 +266,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .tile .tile-ic svg{width:1rem;height:1rem}
 .tile .tile-val{font-size:1.125rem;font-weight:800;line-height:1.5rem}
 .tile .tile-label{font-size:11px;line-height:1rem;color:var(--muted-fg)}
-/* ===== Podium ===== */
 .pod-grid{display:grid;gap:.75rem;grid-template-columns:1fr}
 @media(min-width:640px){.pod-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .pod-card{display:flex;flex-direction:column;align-items:center;gap:.375rem;border-radius:calc(var(--radius) + 4px);
@@ -292,7 +277,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .pod-rank{position:absolute;top:-.75rem;inset-inline-start:50%;transform:translateX(50%);height:1.75rem;width:1.75rem;border-radius:999px;
   display:inline-flex;align-items:center;justify-content:center;background:var(--dark);color:#fff;font-size:.75rem;font-weight:800;border:2px solid var(--card)}
 .pod-card.first .pod-rank{background:#fbbf24;color:#451a03}
-/* ===== Dialogs ===== */
 .dialog-overlay{position:fixed;inset:0;z-index:50;background:var(--overlay);animation:fadeIn .15s}
 .dialog{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:51;display:grid;width:100%;
   max-width:calc(100% - 2rem);gap:1rem;border-radius:calc(var(--radius) + 2px);border:1px solid var(--border);
@@ -323,14 +307,12 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .rowline svg{width:1rem;height:1rem;color:var(--muted-fg);margin-top:.125rem;flex:none}
 .link-row{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
 .link-row .input{flex:1;min-width:12rem;font-size:.75rem}
-/* ===== List rows ===== */
 .lrow{display:flex;flex-wrap:wrap;align-items:center;gap:.625rem;border-bottom:1px solid var(--border);padding:.5rem 0;font-size:.875rem}
 .lrow:last-child{border-bottom:0}
 .lrow .grow{flex:1;min-width:9rem}
 .lrow .sub{font-size:.7rem;color:var(--muted-fg)}
 .acts{display:flex;gap:.25rem;margin-inline-start:auto}
 .mini-h{font-weight:700}.mini-h .cnt{font-weight:400;color:var(--muted-fg)}
-/* ===== Stat editor ===== */
 .stat-grid{display:grid;gap:1rem;grid-template-columns:1fr}
 @media(min-width:768px){.stat-grid{grid-template-columns:1fr 1fr}}
 .st-line{display:grid;grid-template-columns:1fr 4rem 4rem 4rem;gap:.375rem;align-items:center;margin-bottom:.375rem}
@@ -338,7 +320,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .st-head{font-size:10px;font-weight:700;color:var(--muted-fg);text-align:center}
 .scorebox{display:flex;align-items:center;justify-content:center;gap:.75rem;flex-wrap:wrap;margin-bottom:1rem}
 .scorebox .input.score{width:5rem}
-/* ===== Admin shell ===== */
 .admin{position:fixed;inset:0;z-index:60;background:var(--background);display:flex;flex-direction:column;animation:fadeIn .15s}
 .admin-top{background:var(--dark);color:#fff;display:flex;align-items:center;gap:.75rem;padding:.6rem 1rem;flex:none;flex-wrap:wrap}
 .admin-top .ttl{font-weight:800;font-size:.9375rem}
@@ -366,7 +347,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .gm-head{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.875rem}
 .gm-head .grow{flex:1}
 .gm-score{font-weight:800;font-size:1rem}
-/* ===== Chat ===== */
 .chat-wrap{display:flex;flex-direction:column;height:calc(100vh - 9.5rem);border:1px solid var(--border);
   border-radius:calc(var(--radius) + 4px);overflow:hidden;background:var(--card)}
 .chat-head{display:flex;align-items:center;gap:.625rem;padding:.75rem 1rem;border-bottom:1px solid var(--border);background:var(--soft-20)}
@@ -408,7 +388,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
   display:flex;align-items:center;justify-content:center;flex:none;transition:all .15s}
 .chat-send:hover{background:var(--primary-strong)}
 .chat-send svg{width:1.25rem;height:1.25rem;transform:scaleX(-1)}
-/* ===== Toast ===== */
 .toaster{position:fixed;bottom:0;right:0;z-index:100;display:flex;max-height:100vh;width:100%;flex-direction:column-reverse;padding:1rem}
 @media(min-width:640px){.toaster{max-width:420px}}
 .toast{pointer-events:auto;position:relative;display:flex;width:100%;align-items:flex-start;justify-content:space-between;
@@ -419,10 +398,8 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .toast .t-x{position:absolute;inset-inline-start:.5rem;top:.5rem;opacity:.5}
 .toast .t-x:hover{opacity:1}
 .toast .t-x svg{width:1rem;height:1rem}
-/* ===== Leaderboard bar ===== */
 .pl-bar{height:.4rem;background:var(--muted);border-radius:999px;overflow:hidden;min-width:6rem}
 .pl-bar i{display:block;height:100%;background:var(--bar-grad);border-radius:999px;transition:width .8s cubic-bezier(.2,.8,.3,1)}
-/* ===== News ===== */
 .news-list{display:flex;flex-direction:column;gap:.5rem}
 .news-item{display:flex;align-items:flex-start;gap:.625rem;border:1px solid var(--border);border-radius:calc(var(--radius) - 2px);
   padding:.75rem;background:var(--card);transition:background .15s}
@@ -432,12 +409,10 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 .news-item .nic svg{width:1rem;height:1rem}
 .news-item .nt{font-size:.8125rem;font-weight:600;line-height:1.8}
 .news-item .nd{font-size:.7rem;color:var(--muted-fg)}
-/* ===== misc ===== */
 .txt-center{text-align:center}
 .filterbar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
 .filterbar .input.w-sel{width:11rem}
 .counts-line{display:flex;flex-wrap:wrap;column-gap:1rem;row-gap:.25rem;font-size:.75rem;color:var(--muted-fg)}
-/* ===== Responsive ===== */
 @media(max-width:768px){
   .header-title{font-size:1rem}
   .admin-body{flex-direction:column}
@@ -459,7 +434,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
 <body>
 <div class="shell">
 
-  <!-- ═══════ هدر ═══════ -->
   <header class="app-header">
     <div class="header-inner">
       <div class="header-brand">
@@ -485,14 +459,12 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
     </div>
   </header>
 
-  <!-- ═══════ تیکر خبری ═══════ -->
   <div class="ticker">
     <div class="tk-label">اخبار لیگ</div>
     <div class="tk-view"><div class="tk-track" id="tkTrack"></div></div>
     <div class="tk-clock tabular-fa" id="tkClock">--:--:--</div>
   </div>
 
-  <!-- ═══════ محتوا ═══════ -->
   <main class="app-main">
     <div class="tabs-list" id="mainTabs">
       <button class="tabs-trigger active" data-tab="home"></button>
@@ -513,7 +485,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
     <section data-page="news" id="page-news" hidden></section>
   </main>
 
-  <!-- ═══════ فوتر ═══════ -->
   <footer class="app-footer">
     <div class="footer-inner">
       <span>© فصل تحصیلی ۱۴۰۵–۱۴۰۶ — دبیرخانه تربیت بدنی مدرسه سمپاد ۱ بابل</span>
@@ -522,7 +493,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
   </footer>
 </div>
 
-<!-- ═══════ دیالوگ ورود مدیریت ═══════ -->
 <div class="dialog-overlay" id="loginOverlay" hidden></div>
 <div class="dialog sm" id="loginDialog" hidden>
   <button class="dialog-close" id="loginClose"></button>
@@ -543,7 +513,6 @@ select.input{appearance:none;-webkit-appearance:none;cursor:pointer;
   </form>
 </div>
 
-<!-- ═══════ پنل مدیریت ═══════ -->
 <div class="admin" id="adminPanel" hidden>
   <div class="admin-top">
     <svg viewBox="0 0 24 24" fill="none" stroke="#FB923C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.4rem;height:1.4rem">
@@ -588,7 +557,33 @@ function copyText(txt,okMsg){
 }
 function copyFallback(txt,okMsg){const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(okMsg||'در کلیپ‌بورد کپی شد');}catch(e){toast('کپی خودکار ممکن نبود','destructive');}document.body.removeChild(ta);}
 function fetchT(url,opts,ms){opts=opts||{};if('AbortController' in window){const c=new AbortController();opts.signal=c.signal;const t=setTimeout(()=>c.abort(),ms||12000);return fetch(url,opts).finally(()=>clearTimeout(t));}return fetch(url,opts);}
-/* جلالی */
+
+/* ── لایه ذخیره‌سازی مقاوم: اگر حافظه دائمی مرورگر در دسترس نباشد،
+   داده‌ها در حافظه موقت همان نشست نگه داشته می‌شوند و سایت بدون خطا از ابر کار می‌کند ── */
+const SafeStore={
+  persistent:true, warned:false, mem:{},
+  get(k){
+    try{ return localStorage.getItem(k); }catch(e){ this.persistent=false; return (k in this.mem)?this.mem[k]:null; }
+  },
+  set(k,v){
+    try{ localStorage.setItem(k,v); this.persistent=true; return true; }
+    catch(e){
+      this.persistent=false;
+      this.mem[k]=v;
+      if(!this.warned){
+        this.warned=true;
+        setTimeout(()=>{ try{ toast('حافظه دائمی مرورگر در دسترس نیست؛ داده‌ها در همین نشست و روی سرور ابری نگه داشته می‌شوند — سایت سالم است.','destructive'); }catch(_){} },800);
+      }
+      return false;
+    }
+  },
+  remove(k){
+    try{ localStorage.removeItem(k); }catch(e){}
+    delete this.mem[k];
+  }
+};
+
+/* ── تقویم جلالی ── */
 const J_MONTHS=['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'];
 const WEEKDAYS=['یکشنبه','دوشنبه','سه‌شنبه','چهارشنبه','پنجشنبه','جمعه','شنبه'];
 function toJalali(gy,gm,gd){const g_d_m=[0,31,59,90,120,151,181,212,243,273,304,334];let jy=(gy<=1600)?0:979;const y=gy-(gy<=1600?621:1600);const gy2=(gm>2)?y+1:y;let days=365*y+~~((gy2+3)/4)-~~((gy2+99)/100)+~~((gy2+399)/400)-80+gd+g_d_m[gm-1];jy+=33*~~(days/12053);days%=12053;jy+=4*~~(days/1461);days%=1461;if(days>365){jy+=~~((days-1)/365);days=(days-1)%365;}const jm=(days<186)?1+~~(days/31):7+~~((days-186)/30);const jd=1+((days<186)?(days%31):((days-186)%30));return{jy,jm,jd};}
@@ -698,14 +693,25 @@ function buildSeed(){
 
 /* ═════════════ ۴) وضعیت و ذخیره ═════════════ */
 let state=null,stateIsSeed=false,preUpdateBackup=null;
-function loadState(){try{const raw=localStorage.getItem(STORAGE_KEY);if(raw){const o=JSON.parse(raw);
-  if(o&&o.v===DATA_VERSION&&Array.isArray(o.teams)&&Array.isArray(o.games)){
-    /* مهاجرت خودکار فصل تحصیلی به ۱۴۰۵–۱۴۰۶ بدون از دست رفتن داده‌ها */
-    if(o.settings&&typeof o.settings.season==='string'&&o.settings.season.indexOf('۱۴۰۴')!==-1){
-      o.settings.season=SEASON_TEXT;
+function loadState(){
+  try{
+    const raw=SafeStore.get(STORAGE_KEY);
+    if(raw){
+      const o=JSON.parse(raw);
+      if(o&&o.v===DATA_VERSION&&Array.isArray(o.teams)&&Array.isArray(o.games)){
+        if(o.settings&&typeof o.settings.season==='string'&&o.settings.season.indexOf('۱۴۰۴')!==-1){
+          o.settings.season=SEASON_TEXT;
+        }
+        stateIsSeed=false;return o;
+      }
     }
-    stateIsSeed=false;return o;}}}catch(e){}stateIsSeed=true;return buildSeed();}
-function saveState(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(e){toast('فضای ذخیره‌سازی مرورگر پر است','destructive');}}
+  }catch(e){}
+  stateIsSeed=true;return buildSeed();
+}
+function saveState(){
+  /* در حالت حافظه موقت، خطا silent است — ابر منبع اصلی است */
+  SafeStore.set(STORAGE_KEY,JSON.stringify(state));
+}
 function commit(silent){
   stateIsSeed=false;
   state.meta.updated=new Date().toISOString();
@@ -717,70 +723,247 @@ const bc=('BroadcastChannel' in window)?new BroadcastChannel('sampad-league-sync
 function bcPost(){if(bc)bc.postMessage({kind:'league-state',state});}
 if(bc){bc.onmessage=(ev)=>{if(ev.data&&ev.data.kind==='league-state'&&ev.data.state){state=ev.data.state;stateIsSeed=false;renderAll();toast('اطلاعات لیگ به‌روزرسانی شد');}};}
 
-/* ═════════════ ۵) حالت آنلاین (سرور ابری) ═════════════ */
+/* ═════════════ ۵) حالت آنلاین — ۵ سرویس ابری + گیت‌هاب ═════════════ */
 const POLL_MS=20000;
+const CLOUD_PROVIDERS=[
+  {p:'jsn',name:'JSONStorage',base:'https://api.jsonstorage.net/v1/json'},
+  {p:'jbl',name:'JsonBlob',base:'https://jsonblob.com/api/jsonBlob'},
+  {p:'ptr',name:'Pantry',base:'https://getpantry.cloud/pantry'},
+  {p:'kvd',name:'KVdb',base:'https://kvdb.io/'},
+  {p:'xjs',name:'ExtendsClass',base:'https://json.extendsclass.com/bin'}
+];
+function provLabel(p){return {jsn:'JSONStorage',jbl:'JsonBlob',ptr:'Pantry',kvd:'KVdb',xjs:'ExtendsClass',gh:'GitHub Gist',cus:'سرویس سفارشی'}[p]||p;}
 const Cloud={
-  cfg:null,status:'off',lastErr:'',lastSync:null,pushTimer:null,pollTimer:null,lastToastErr:0,
+  cfg:null,status:'off',lastErr:'',lastSync:null,lastTry:'',pushTimer:null,pollTimer:null,lastToastErr:0,
   live(){return this.status==='live'&&!!this.cfg;},
-  code(){return this.cfg?(this.cfg.p+':'+this.cfg.id):'';},
-  parseCode(t){t=String(t||'').trim();const m=t.match(/#cloud=([^&]+)/);if(m)t=decodeURIComponent(m[1]).trim();
-    if(/^jsn:/.test(t))return{p:'jsn',id:t.slice(4).trim()};if(/^jbl:/.test(t))return{p:'jbl',id:t.slice(4).trim()};if(/^cus:/.test(t))return{p:'cus',id:t.slice(4).trim()};
+  code(){if(!this.cfg)return '';
+    if(this.cfg.p==='gh')return 'gh:'+(this.cfg.u||'')+':'+this.cfg.id;
+    return this.cfg.p+':'+this.cfg.id;},
+  parseCode(t){
+    t=String(t||'').trim();
+    const m=t.match(/#cloud=([^&]+)/);
+    if(m)t=decodeURIComponent(m[1]).trim();
+    if(/^jsn:/.test(t))return{p:'jsn',id:t.slice(4).trim()};
+    if(/^jbl:/.test(t))return{p:'jbl',id:t.slice(4).trim()};
+    if(/^kvd:/.test(t))return{p:'kvd',id:t.slice(4).trim()};
+    if(/^ptr:/.test(t))return{p:'ptr',id:t.slice(4).trim()};
+    if(/^xjs:/.test(t))return{p:'xjs',id:t.slice(4).trim()};
+    if(/^ght:/i.test(t))return{p:'gh-new',tk:t.slice(4).trim()};
+    if(/^gh:/i.test(t)){
+      const parts=t.slice(3).trim().split(':');
+      if(parts.length>=3)return{p:'gh',u:parts[0].trim(),id:parts[1].trim(),tk:parts[2].trim()};
+      if(parts.length===2)return{p:'gh',u:parts[0].trim(),id:parts[1].trim()};
+      return{p:'gh',id:parts[0].trim()};
+    }
     let a=t.match(/jsonstorage\.net\/v1\/json\/([A-Za-z0-9\-]+)/i);if(a)return{p:'jsn',id:a[1]};
     a=t.match(/jsonblob\.com\/api\/jsonBlob\/([A-Za-z0-9]+)/i);if(a)return{p:'jbl',id:a[1]};
-    try{const j=JSON.parse(t);if(j&&(j.p==='jsn'||j.p==='jbl'||j.p==='cus')&&j.id)return j;}catch(e){}return null;},
-  endpoint(){if(!this.cfg)return null;if(this.cfg.p==='jsn')return 'https://api.jsonstorage.net/v1/json/'+encodeURIComponent(this.cfg.id);
-    if(this.cfg.p==='jbl')return 'https://jsonblob.com/api/jsonBlob/'+encodeURIComponent(this.cfg.id);
-    if(this.cfg.p==='cus')return this.cfg.id;return null;},
+    a=t.match(/getpantry\.cloud\/pantry\/([A-Za-z0-9]+)/i);if(a)return{p:'ptr',id:a[1]};
+    a=t.match(/kvdb\.io\/([A-Za-z0-9]+)/i);if(a)return{p:'kvd',id:a[1]};
+    a=t.match(/json\.extendsclass\.com\/bin\/([A-Za-z0-9]+)/i);if(a)return{p:'xjs',id:a[1]};
+    a=t.match(/gist\.githubusercontent\.com\/([^\/]+)\/([A-Za-z0-9]+)/i);if(a)return{p:'gh',u:a[1],id:a[2]};
+    a=t.match(/gist\.github\.com\/([^\/]+)\/([A-Za-z0-9]+)/i);if(a)return{p:'gh',u:a[1],id:a[2]};
+    try{const j=JSON.parse(t);if(j&&(j.p==='jsn'||j.p==='jbl'||j.p==='ptr'||j.p==='kvd'||j.p==='xjs'||j.p==='gh'||j.p==='cus')&&j.id)return j;}catch(e){}
+    return null;},
+  endpoint(){
+    if(!this.cfg)return null;
+    const id=encodeURIComponent(this.cfg.id||'');
+    if(this.cfg.p==='jsn')return 'https://api.jsonstorage.net/v1/json/'+id;
+    if(this.cfg.p==='jbl')return 'https://jsonblob.com/api/jsonBlob/'+id;
+    if(this.cfg.p==='ptr')return 'https://getpantry.cloud/pantry/'+id+'/basket/league';
+    if(this.cfg.p==='kvd')return 'https://kvdb.io/'+id+'/league-data';
+    if(this.cfg.p==='xjs')return 'https://json.extendsclass.com/bin/'+id;
+    if(this.cfg.p==='gh')return 'https://api.github.com/gists/'+id;
+    if(this.cfg.p==='cus')return this.cfg.id;
+    return null;},
+  pullUrl(){
+    if(this.cfg&&this.cfg.p==='gh'&&this.cfg.u)
+      /* شکستن کش CDN گیت‌هاب تا به‌روزرسانی زنده واقعاً ظرف چند ثانیه برسد */
+      return 'https://gist.githubusercontent.com/'+this.cfg.u+'/'+this.cfg.id+'/raw/league-data.json?cb='+Date.now();
+    return this.endpoint();},
   async createStore(){
     this.status='connecting';this.lastErr='';this.updateUI();
-    const body=JSON.stringify(state);let cfg=null;
-    try{const r=await fetchT('https://api.jsonstorage.net/v1/json',{method:'POST',headers:{'Content-Type':'application/json'},body},15000);
-      if(r.ok){const j=await r.json();if(j&&j.uri)cfg={p:'jsn',id:String(j.uri).split('/').pop()};}}catch(e){}
-    if(!cfg){try{const r=await fetchT('https://jsonblob.com/api/jsonBlob',{method:'POST',headers:{'Content-Type':'application/json'},body},15000);
-      const id=r.headers.get('X-jsonblob')||(r.headers.get('Location')||'').split('/').pop();
-      if(r.ok&&id)cfg={p:'jbl',id:id};}catch(e){}}
-    if(cfg){this.cfg=cfg;this.status='live';try{localStorage.setItem(CLOUD_KEY,JSON.stringify(cfg));}catch(e){}
-      this.startPolling();this.push();}
-    else{this.status='error';this.lastErr='ساخت فروشگاه ابری ناموفق بود — اتصال اینترنت را بررسی کنید';}
-    this.updateUI();return cfg;},
+    const body=JSON.stringify(state);
+    for(const prov of CLOUD_PROVIDERS){
+      this.lastTry=prov.name;this.updateUI();
+      let cfg=null;
+      try{
+        if(prov.p==='jsn'){
+          const r=await fetchT(prov.base,{method:'POST',headers:{'Content-Type':'application/json'},body:body},12000);
+          if(r.ok){const j=await r.json();if(j&&j.uri)cfg={p:'jsn',id:String(j.uri).split('/').pop()};}
+        }else if(prov.p==='jbl'){
+          const r=await fetchT(prov.base,{method:'POST',headers:{'Content-Type':'application/json'},body:body},12000);
+          const id=r.headers.get('X-jsonblob')||(r.headers.get('Location')||'').split('/').pop();
+          if(r.ok&&id)cfg={p:'jbl',id:id};
+        }else if(prov.p==='ptr'){
+          const r=await fetchT(prov.base,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:'Sampad Basketball League',description:'League data',notifications:{enabled:false}})},12000);
+          if(r.ok){const j=await r.json();if(j&&j.pantryID)cfg={p:'ptr',id:j.pantryID};}
+        }else if(prov.p==='kvd'){
+          const r=await fetchT(prov.base,{method:'POST'},12000);
+          if(r.ok){const t=(await r.text()).trim();if(t&&t.length<80)cfg={p:'kvd',id:t};}
+        }else if(prov.p==='xjs'){
+          const r=await fetchT(prov.base,{method:'POST',headers:{'Content-Type':'application/json'},body:body},12000);
+          if(r.ok){const j=await r.json();if(j&&j.id)cfg={p:'xjs',id:j.id};}
+        }
+      }catch(e){}
+      if(cfg){
+        this.cfg=cfg;
+        this.status='live';this.lastErr='';this.updateUI();
+        await this.push();
+        if(this.status==='live'){
+          SafeStore.set(CLOUD_KEY,JSON.stringify(cfg));
+          this.startPolling();
+          this.updateUI();
+          return cfg;
+        }
+        this.cfg=null;
+      }
+    }
+    this.status='error';
+    this.lastErr='هیچ‌کدام از سرویس‌های ابری در شبکه شما در دسترس نبودند. راه‌حل: با اینترنت گوشی (هات‌اسپات) دوباره امتحان کنید، یا از «روش مطمئن گیت‌هاب» در همین صفحه استفاده کنید.';
+    this.updateUI();
+    return null;},
   async connect(codeOrCfg,silent){
-    const cfg=(codeOrCfg&&typeof codeOrCfg==='object')?codeOrCfg:this.parseCode(codeOrCfg);
-    if(!cfg||!cfg.id){this.status='error';this.lastErr='کد ابری معتبر نیست';if(!silent)toast(this.lastErr,'destructive');this.updateUI();return false;}
-    this.cfg=cfg;this.status='connecting';this.updateUI();
+    let cfg=(codeOrCfg&&typeof codeOrCfg==='object')?codeOrCfg:this.parseCode(codeOrCfg);
+    if(!cfg||(!cfg.id&&!cfg.tk)){
+      this.status='error';this.lastErr='کد ابری معتبر نیست';
+      if(!silent)toast(this.lastErr,'destructive');
+      this.updateUI();return false;}
+    if(cfg.p==='gh-new'){
+      this.status='connecting';this.lastErr='';this.lastTry='GitHub';this.updateUI();
+      try{
+        const r=await fetchT('https://api.github.com/gists',{method:'POST',
+          headers:{'Authorization':'Bearer '+cfg.tk,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+          body:JSON.stringify({description:'Sampad Basketball League Data',public:true,files:{'league-data.json':{content:JSON.stringify(state)}}})},15000);
+        if(!r.ok){
+          this.status='error';
+          this.lastErr='ساخت Gist ناموفق بود (کد '+r.status+') — توکن باید دسترسی Gist داشته باشد';
+          this.updateUI();if(!silent)toast(this.lastErr,'destructive');
+          return false;}
+        const j=await r.json();
+        cfg={p:'gh',id:j.id,u:(j.owner&&j.owner.login)||'',tk:cfg.tk};
+      }catch(e){
+        this.status='error';this.lastErr='دسترسی به api.github.com برقرار نشد';
+        this.updateUI();return false;}
+    }
+    if(!cfg.id){
+      this.status='error';this.lastErr='کد ابری معتبر نیست';
+      this.updateUI();return false;}
+    this.cfg=cfg;
+    this.status='connecting';this.lastTry=provLabel(cfg.p);this.updateUI();
+    if(cfg.p==='gh'&&!cfg.u&&cfg.tk){
+      try{
+        const r=await fetchT(this.endpoint(),{method:'GET',headers:{'Authorization':'Bearer '+cfg.tk,'Accept':'application/vnd.github+json'}},12000);
+        if(r.ok){const j=await r.json();this.cfg.u=(j.owner&&j.owner.login)||'';}
+      }catch(e){}
+    }
     let ok=false;
-    try{const r=await fetchT(this.endpoint(),{method:'GET'},12000);ok=r.ok;}catch(e){ok=false;}
-    if(!ok){this.status='error';this.lastErr='اتصال به فروشگاه ابری برقرار نشد';if(!silent)toast(this.lastErr,'destructive');this.updateUI();return false;}
-    try{localStorage.setItem(CLOUD_KEY,JSON.stringify(cfg));}catch(e){}
-    this.status='live';this.lastErr='';this.startPolling();
-    if(isAuthed())this.push();
+    try{const r=await fetchT(this.pullUrl(),{method:'GET'},12000);ok=r.ok;}catch(e){ok=false;}
+    if(!ok&&cfg.p==='gh'&&cfg.tk){
+      try{const r=await fetchT(this.endpoint(),{method:'GET',headers:{'Authorization':'Bearer '+cfg.tk,'Accept':'application/vnd.github+json'}},12000);ok=r.ok;}catch(e){}
+    }
+    if(!ok){
+      this.status='error';
+      this.lastErr='اتصال به '+provLabel(cfg.p)+' برقرار نشد';
+      if(!silent)toast(this.lastErr,'destructive');
+      this.updateUI();return false;}
+    SafeStore.set(CLOUD_KEY,JSON.stringify(cfg));
+    this.status='live';this.lastErr='';
+    this.startPolling();
+    if(isAuthed())await this.push();
     await this.pull(false);
     if(!silent)toast('حالت آنلاین فعال شد — تغییرات به‌صورت زنده دریافت می‌شود');
     this.updateUI();return true;},
   disconnect(){if(this.pollTimer){clearInterval(this.pollTimer);this.pollTimer=null;}clearTimeout(this.pushTimer);
-    this.cfg=null;this.status='off';this.lastErr='';try{localStorage.removeItem(CLOUD_KEY);}catch(e){}this.updateUI();},
+    this.cfg=null;this.status='off';this.lastErr='';SafeStore.remove(CLOUD_KEY);this.updateUI();},
   startPolling(){if(this.pollTimer)clearInterval(this.pollTimer);
-    this.pollTimer=setInterval(()=>{if(!document.hidden)this.pull(false);},POLL_MS);},
+    this.pollTimer=setInterval(()=>{
+      if(document.hidden)return;
+      this.pull(false);
+      /* تلاش مجدد خودکار ارسال، اگر ارسال قبلی شکست خورده بود */
+      if(isAuthed()&&this.cfg&&this.status==='error'&&(this.cfg.p!=='gh'||this.cfg.tk))this.push();
+    },POLL_MS);},
   schedulePush(){if(!this.cfg||!isAuthed())return;clearTimeout(this.pushTimer);this.pushTimer=setTimeout(()=>this.push(),1800);},
-  async push(){if(!this.cfg||!isAuthed())return;
-    try{const r=await fetchT(this.endpoint(),{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(state)},15000);
+  async push(){
+    if(!this.cfg||!isAuthed())return;
+    if(this.cfg.p==='gh'&&!this.cfg.tk)return;
+    const body=JSON.stringify(state);
+    try{
+      let r;
+      if(this.cfg.p==='gh'){
+        r=await fetchT(this.endpoint(),{method:'PATCH',
+          headers:{'Authorization':'Bearer '+this.cfg.tk,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+          body:JSON.stringify({files:{'league-data.json':{content:body}}})},15000);
+      }else{
+        r=await fetchT(this.endpoint(),{method:'PUT',headers:{'Content-Type':'application/json'},body:body},15000);
+        if(!r.ok&&this.cfg.p==='ptr'){
+          r=await fetchT(this.endpoint(),{method:'POST',headers:{'Content-Type':'application/json'},body:body},15000);
+        }
+      }
       if(!r.ok)throw new Error('status '+r.status);
       if(this.status!=='live'){this.status='live';this.lastErr='';this.updateUI();}
-      this.lastSync=new Date();updateSaveChip();}
-    catch(e){this.status='error';this.lastErr='ارسال به سرور ابری ناموفق بود؛ در اتصال بعدی ارسال می‌شود';this.updateUI();
-      if(Date.now()-this.lastToastErr>180000){this.lastToastErr=Date.now();toast('همگام‌سازی ابری موقتاً ناموفق بود؛ داده‌ها محلی ذخیره شده‌اند','destructive');}}},
-  async pull(showToast){if(!this.cfg)return;
-    try{const r=await fetchT(this.endpoint(),{method:'GET'},12000);if(!r.ok)throw new Error('status '+r.status);
-      const remote=await r.json();
-      if(!remote||!Array.isArray(remote.teams)||!Array.isArray(remote.games))throw new Error('bad payload');
-      const ru=new Date((remote.meta&&remote.meta.updated)||0).getTime();
-      const lu=new Date((state&&state.meta&&state.meta.updated)||0).getTime();
-      if(ru>lu+500||stateIsSeed){state=remote;stateIsSeed=false;saveState();renderAll();if(showToast)toast('اطلاعات زنده از سرور ابری دریافت شد');}
-      if(this.status!=='live'){this.status='live';this.lastErr='';this.updateUI();}
-      this.lastSync=new Date();}
-    catch(e){if(this.status==='live'){this.status='error';this.lastErr='دریافت از سرور ابری ناموفق بود؛ تلاش مجدد خودکار انجام می‌شود';this.updateUI();}}},
-  badge(){const s=this.status;const cls=s==='live'?'st-live':s==='error'?'st-err':'st-wait';
-    const lbl={off:'غیرفعال',connecting:'در حال اتصال…',live:'متصل و زنده',error:'خطای اتصال'}[s]||'غیرفعال';
-    return '<span class="st-badge '+cls+'">'+lbl+'</span>';},
+      this.lastSync=new Date();updateSaveChip();
+    }
+    catch(e){
+      this.status='error';
+      this.lastErr='ارسال به '+provLabel(this.cfg.p)+' ناموفق بود؛ داده‌ها نگه داشته شده‌اند و به‌طور خودکار دوباره تلاش می‌شود';
+      this.updateUI();
+      if(Date.now()-this.lastToastErr>180000){
+        this.lastToastErr=Date.now();
+        toast('همگام‌سازی ابری موقتاً ناموفق بود؛ به‌طور خودکار دوباره تلاش می‌شود','destructive');}}},
+  async pull(showToast){
+    if(!this.cfg)return;
+    const tryUrls=[];
+    tryUrls.push(this.pullUrl());
+    if(this.cfg.p==='gh'&&this.cfg.tk)tryUrls.push(this.endpoint());
+    for(const url of tryUrls){
+      try{
+        const headers={};
+        if(url.indexOf('api.github.com')!==-1&&this.cfg.tk){
+          headers.Authorization='Bearer '+this.cfg.tk;
+          headers.Accept='application/vnd.github+json';
+        }
+        const r=await fetchT(url,{method:'GET',headers:headers},12000);
+        if(!r.ok)throw new Error('status '+r.status);
+        let remote=null;
+        if(url.indexOf('api.github.com')!==-1){
+          const j=await r.json();
+          const f=j.files&&j.files['league-data.json'];
+          if(!f)throw new Error('no file');
+          remote=JSON.parse(f.content);
+        }else{
+          remote=await r.json();
+        }
+        if(!remote||!Array.isArray(remote.teams)||!Array.isArray(remote.games))throw new Error('bad payload');
+        const ru=new Date((remote.meta&&remote.meta.updated)||0).getTime();
+        const lu=new Date((state&&state.meta&&state.meta.updated)||0).getTime();
+        if(ru>lu+500||stateIsSeed){
+          state=remote;stateIsSeed=false;saveState();renderAll();
+          if(showToast)toast('اطلاعات زنده از '+provLabel(this.cfg.p)+' دریافت شد');}
+        if(this.status!=='live'){this.status='live';this.lastErr='';this.updateUI();}
+        this.lastSync=new Date();
+        return;
+      }catch(e){ /* تلاش با مسیر بعدی */ }
+    }
+    if(this.status==='live'){
+      this.status='error';
+      this.lastErr='دریافت از '+provLabel(this.cfg.p)+' موقتاً ناموفق بود؛ تلاش مجدد خودکار انجام می‌شود';
+      this.updateUI();}},
+  async diag(){
+    const out=[];
+    for(const prov of CLOUD_PROVIDERS){
+      let ok=false;const t0=Date.now();
+      try{await fetchT(prov.base,{method:'GET'},8000);ok=true;}catch(e){}
+      out.push({name:prov.name,ok:ok,ms:Date.now()-t0});}
+    let gh=false;const t0=Date.now();
+    try{await fetchT('https://api.github.com',{method:'GET'},8000);gh=true;}catch(e){}
+    out.push({name:'GitHub API',ok:gh,ms:Date.now()-t0});
+    return out;},
+  badge(){
+    const s=this.status;
+    let lbl={off:'غیرفعال',connecting:'در حال اتصال…',live:'متصل و زنده',error:'خطای اتصال'}[s]||'غیرفعال';
+    if(s==='connecting'&&this.lastTry)lbl='تلاش با '+this.lastTry+'…';
+    const cls=s==='live'?'st-live':s==='error'?'st-err':'st-wait';
+    return '<span class="st-badge '+cls+'">'+lbl+(this.live()&&this.cfg?' ('+provLabel(this.cfg.p)+')':'')+'</span>';},
   updateUI(){updateSaveChip();
     const hd=document.getElementById('hdCloud');
     if(hd){hd.hidden=!this.live();}
@@ -792,8 +975,9 @@ function checkHashCloud(){const h=location.hash||'';const m=h.match(/#cloud=([^&
   const cfg=Cloud.parseCode(decodeURIComponent(m[1]));
   if(!cfg){toast('کد ابری در لینک معتبر نیست','destructive');return true;}
   Cloud.connect(cfg,true);return true;}
-function initCloud(){let cfg=null;try{const raw=localStorage.getItem(CLOUD_KEY);if(raw)cfg=JSON.parse(raw);}catch(e){}
-  if(!cfg&&CLOUD_CODE_DEFAULT){cfg=Cloud.parseCode(CLOUD_CODE_DEFAULT);if(cfg){try{localStorage.setItem(CLOUD_KEY,JSON.stringify(cfg));}catch(e){}}}
+function initCloud(){let cfg=null;
+  try{const raw=SafeStore.get(CLOUD_KEY);if(raw)cfg=JSON.parse(raw);}catch(e){}
+  if(!cfg&&CLOUD_CODE_DEFAULT){cfg=Cloud.parseCode(CLOUD_CODE_DEFAULT);if(cfg){SafeStore.set(CLOUD_KEY,JSON.stringify(cfg));}}
   if(cfg)Cloud.connect(cfg,true);}
 
 /* ═════════════ ۶) لینک به‌روزرسانی آفلاین ═════════════ */
@@ -873,10 +1057,9 @@ function teamLogo(t,size){const s=size||28;const fs=Math.round(s*0.42);
   return '<span class="team-logo" style="background:'+(t.color||'#EA580C')+';height:'+s+'px;width:'+s+'px;font-size:'+fs+'px">'+esc(t.short||t.name.slice(0,2))+'</span>';}
 function metaChip(ic,txt){return '<span>'+icon(ic)+txt+'</span>';}
 function rankCls(r){return r===1?'rank-1':r===2?'rank-2':r===3?'rank-3':(r<=4?'rank-top':'rank-rest');}
-
-/* ═════════════ ۹) رندر صفحات عمومی ═════════════ */
 function safeRender(n,fn){try{fn();}catch(e){if(window.console&&console.warn)console.warn('[render:'+n+']',e);}}
 
+/* ═════════════ ۹) رندر صفحات عمومی ═════════════ */
 function renderHome(){
   const pg=document.getElementById('page-home');
   const f=finishedGames(),s=scheduledGames(),next=getNextGame();
@@ -1436,7 +1619,7 @@ function logout(){setAuth(false);closeAdmin();
 
 /* ═════════════ ۱۴) پنل مدیریت ═════════════ */
 let adminOpen=false;
-const adminUI={tab:'dash',editingTeam:null,resultFor:null,newGameOpen:false,linkOut:'',confirmDel:null};
+const adminUI={tab:'dash',editingTeam:null,resultFor:null,newGameOpen:false,linkOut:'',confirmDel:null,cloudDiag:null};
 const TABS=[
   {id:'dash',label:'داشبورد',icon:'chart'},
   {id:'chat',label:'دستیار هوشمند',icon:'sparkle'},
@@ -1621,12 +1804,24 @@ function tabNewsAdmin(){
   h+='</div></div>';
   return h;}
 function tabData(){
-  let size=0;try{size=Math.round((localStorage.getItem(STORAGE_KEY)||'').length/1024*10)/10;}catch(e){}
+  let size=0;
+  try{const raw=SafeStore.get(STORAGE_KEY);if(raw)size=Math.round(raw.length/1024*10)/10;}catch(e){}
   let h='<div class="ad-h"><div><h2>داده و حالت آنلاین</h2><p>به‌روزرسانی زنده برای همه، بدون ارسال فایل جدید</p></div>'+Cloud.badge()+'</div>';
+  if(!SafeStore.persistent){
+    h+='<div class="warn-box" style="margin-bottom:1rem"><div class="rowline">'+icon('warn')+'<span><b>حافظه دائمی مرورگر در دسترس نیست</b> (احتمالاً پنجره ناشناس یا محدودیت تنظیمات مرورگر). داده‌ها در همین نشست و روی سرور ابری نگه داشته می‌شوند و سایت سالم کار می‌کند. برای ذخیره دائمی، سایت را در پنجره عادی مرورگر باز کنید.</span></div></div>';
+  }
+  h+='<div class="card"><div class="card-header"><div class="card-title">'+icon('chart')+'تشخیص سرویس‌های در دسترس در شبکه شما</div></div><div class="card-content pt0">'
+    +'<div class="form-row"><button class="btn btn-outline btn-sm" data-act="cloud-diag">'+icon('refresh')+'بررسی سرویس‌ها</button></div>';
+  if(adminUI.cloudDiag){
+    h+='<div class="form-row" style="margin-top:.75rem">'+adminUI.cloudDiag.map(d=>
+      '<span class="st-badge '+(d.ok?'st-live':'st-err')+'">'+d.name+': '+(d.ok?'در دسترس ('+toFa(d.ms)+' میلی‌ثانیه)':'مسدود')+'</span>').join('')+'</div>'
+      +'<div class="hint" style="margin-top:.5rem">هر سرویسی که «در دسترس» بود، در ساخت فروشگاه ابری به‌صورت خودکار استفاده می‌شود. اگر فقط GitHub API در دسترس بود، از «روش مطمئن گیت‌هاب» پایین صفحه استفاده کنید.</div>';
+  }
+  h+='</div></div>';
   h+='<div class="card"><div class="card-header"><div class="card-title">'+icon('bolt')+'حالت آنلاین (همگام‌سازی زنده)</div></div><div class="card-content pt0">';
   if(Cloud.lastErr)h+='<div class="error-box" style="margin-bottom:.75rem">'+esc(Cloud.lastErr)+'</div>';
   if(Cloud.live()){
-    h+='<div class="sync-box">اتصال زنده فعال است. هر تغییری در پنل حداکثر تا <b>حدود ۲۰ ثانیه</b> بعد روی سایتِ همه اعمال می‌شود — بدون ارسال فایل یا لینک. برای اتصال خودکار بازدیدکننده‌های تازه، کد ابری را در متغیر <b>CLOUD_CODE_DEFAULT</b> ابتدای اسکریپت جای‌گذاری کنید.</div>'
+    h+='<div class="sync-box">اتصال زنده از طریق <b>'+provLabel(Cloud.cfg.p)+'</b> فعال است. هر تغییری در پنل حداکثر تا <b>حدود ۲۰ ثانیه</b> بعد روی سایتِ همه اعمال می‌شود — بدون ارسال فایل یا لینک. برای اتصال خودکار بازدیدکننده‌های تازه، کد ابری را در متغیر <b>CLOUD_CODE_DEFAULT</b> ابتدای اسکریپت جای‌گذاری کنید.</div>'
       +'<div class="form-grid cols-2" style="margin-top:.75rem">'
       +'<div class="field"><label class="label">کد ابری این سایت</label><input class="input ltr" readonly value="'+esc(Cloud.code())+'"></div>'
       +'<div class="field"><label class="label">لینک اتصال (یک‌بار در کانال مدرسه بفرستید)</label><input class="input ltr" readonly value="'+esc(buildConnectLink())+'"></div>'
@@ -1638,16 +1833,29 @@ function tabData(){
       +'</div>'
       +(Cloud.lastSync?'<div class="hint" style="margin-top:.5rem">آخرین همگام‌سازی موفق: <b>'+toFa(pad2(Cloud.lastSync.getHours())+':'+pad2(Cloud.lastSync.getMinutes()))+'</b></div>':'');
   }else{
-    h+='<div class="sync-box">با فعال‌کردن حالت آنلاین، نتایج ثبت‌شده در پنل به‌صورت <b>زنده</b> روی سایتِ همه اعمال می‌شود — بدون ارسال دوباره فایل. فقط <b>یک‌بار</b> لازم است «لینک اتصال» را در کانال مدرسه بفرستید؛ از آن به بعد همه‌چیز خودکار است.</div>'
+    h+='<div class="sync-box">با فعال‌کردن حالت آنلاین، نتایج ثبت‌شده در پنل به‌صورت <b>زنده</b> روی سایتِ همه اعمال می‌شود. سیستم به‌ترتیب <b>۵ سرویس ابری</b> را امتحان می‌کند و اولین سرویسِ در دسترس را برمی‌دارد.</div>'
       +'<div class="form-row" style="margin-top:.75rem"><button class="btn btn-default btn-sm" data-act="cloud-create">'+icon('bolt')+'ساخت فروشگاه ابری و فعال‌سازی</button></div>'
       +'<div class="form-grid cols-2" style="margin-top:.75rem">'
-      +'<div class="field"><label class="label">یا اتصال با کد / لینک ابری موجود</label><input class="input ltr" id="cloudCode" placeholder="jsn:... یا jbl:..."></div>'
+      +'<div class="field"><label class="label">یا اتصال با کد / لینک ابری موجود</label><input class="input ltr" id="cloudCode" placeholder="jsn:... یا jbl:... یا gh:..."></div>'
       +'<div class="field"><label class="label">&nbsp;</label><button class="btn btn-outline btn-sm" data-act="cloud-connect">'+icon('link')+'اتصال با این کد</button></div>'
       +'</div>';
   }
   h+='</div></div>';
-  h+='<div class="card"><div class="card-header"><div class="card-title">'+icon('link')+'لینک به‌روزرسانی آفلاین (روش جایگزین)</div></div><div class="card-content pt0">'
-    +'<div class="sync-box">اگر سرویس‌های ابری در شبکه مدرسه در دسترس نبودند، از این روش استفاده کنید: لینک را در کانال بفرستید؛ هرکس روی آن بزند داده‌های جدید در مرورگرش ذخیره می‌شود.</div>'
+  if(!Cloud.live()||(Cloud.cfg&&Cloud.cfg.p==='gh')){
+    h+='<div class="card"><div class="card-header"><div class="card-title">'+icon('key')+'روش مطمئن: ابر روی گیت‌هاب (اگر همه سرویس‌ها مسدود بودند)</div></div><div class="card-content pt0">'
+      +'<div class="sync-box">چون گیت‌هاب برای شما باز است، می‌توان داده‌ها را روی یک <b>Gist</b> ذخیره کنید:<br>'
+      +'۱) در گیت‌هاب: عکس پروفایل → <b>Settings</b> → پایین صفحه <b>Developer settings</b> → <b>Personal access tokens → Tokens (classic)</b> → <b>Generate new token (classic)</b><br>'
+      +'۲) فقط تیک <b>gist</b> را بزنید → Generate → توکن (ghp_...) را کپی کنید<br>'
+      +'۳) توکن را در کادر زیر بچسبانید و دکمه را بزنید — همه‌چیز خودکار ساخته و متصل می‌شود.</div>'
+      +'<div class="form-grid cols-2" style="margin-top:.75rem">'
+      +'<div class="field"><label class="label">توکن گیت‌هاب (ghp_...)</label><input class="input ltr" type="password" id="ghToken" placeholder="ghp_..."></div>'
+      +'<div class="field"><label class="label">&nbsp;</label><button class="btn btn-default btn-sm" data-act="cloud-gh">'+icon('bolt')+'ساخت Gist و اتصال</button></div>'
+      +'</div>'
+      +'<div class="hint" style="margin-top:.5rem">نکته امنیتی: توکن فقط در مرورگر شما ذخیره می‌شود و در لینک اشتراک‌گذاری برای بازدیدکننده‌ها قرار نمی‌گیرد.</div>'
+      +'</div></div>';
+  }
+  h+='<div class="card"><div class="card-header"><div class="card-title">'+icon('link')+'لینک به‌روزرسانی آفلاین (روش جایگزین بدون سرور)</div></div><div class="card-content pt0">'
+    +'<div class="sync-box">اگر هیچ‌کدام از سرویس‌ها در دسترس نبودند، از این روش استفاده کنید: لینک را در کانال بفرستید؛ هرکس روی آن بزند داده‌های جدید در مرورگرش ذخیره می‌شود.</div>'
     +'<div class="form-row" style="margin-top:.75rem">'
     +'<button class="btn btn-outline btn-sm" data-act="gen-link">'+icon('link')+'ساخت لینک</button>'
     +'<button class="btn btn-outline btn-sm" data-act="copy-link">'+icon('share')+'کپی لینک</button></div>'
@@ -1688,10 +1896,10 @@ function tabSettings(){
 
 /* ═════════════ ۱۵) چت دستیار ═════════════ */
 let chatMsgs=[];
-function loadChat(){try{const raw=localStorage.getItem(CHAT_KEY);if(raw)chatMsgs=JSON.parse(raw)||[];}catch(e){chatMsgs=[];}
+function loadChat(){try{const raw=SafeStore.get(CHAT_KEY);if(raw)chatMsgs=JSON.parse(raw)||[];}catch(e){chatMsgs=[];}
   if(!chatMsgs.length){chatMsgs.push({role:'ai',
     html:'سلام مدیر محترم! من دستیار مدیریت لیگ هستم و کل سایت را از همین‌جا کنترل می‌کنم.<br>کافی است نتایج، برنامه بازی‌ها یا آمار بازیکنان را به زبان معمولی بنویسید؛ جدول، رتبه‌بندی‌ها، تیکر و شمارش معکوس همه خودکار ساخته می‌شوند.<br>برای دیدن نمونه جمله‌ها بنویسید: <b>راهنما</b>',t:Date.now()});}}
-function saveChat(){try{localStorage.setItem(CHAT_KEY,JSON.stringify(chatMsgs.slice(-200)));}catch(e){}}
+function saveChat(){SafeStore.set(CHAT_KEY,JSON.stringify(chatMsgs.slice(-100)));}
 function tabChat(){
   return '<div class="chat-wrap">'
     +'<div class="chat-head"><div class="av">'+icon('sparkle')+'</div>'
@@ -1827,19 +2035,32 @@ function onAdminClick(e){
       adminUI.confirmDel=null;
       state.news=state.news.filter(n=>n.id!==id);
       commit(true);renderAdminTab();toast('خبر حذف شد');break;}
+    case 'cloud-diag':
+      toast('در حال بررسی سرویس‌ها… چند ثانیه صبر کنید');
+      Cloud.diag().then(res=>{adminUI.cloudDiag=res;renderAdminTab();
+        const okCount=res.filter(x=>x.ok).length;
+        toast(okCount?('«'+toFa(okCount)+'» سرویس در شبکه شما در دسترس است'):('هیچ سرویسی در دسترس نیست؛ از روش گیت‌هاب یا لینک آفلاین استفاده کنید'),okCount?'':'destructive');});
+      break;
     case 'cloud-create':
-      toast('در حال ساخت فروشگاه ابری…');
+      toast('در حال ساخت فروشگاه ابری… سرویس‌ها به‌ترتیب امتحان می‌شوند');
       Cloud.createStore().then(cfg=>{renderAdminTab();
-        if(cfg)toast('حالت آنلاین فعال شد! لینک اتصال را یک‌بار در کانال مدرسه بفرستید');
-        else toast('ساخت فروشگاه ابری ناموفق بود','destructive');});
+        if(cfg)toast('حالت آنلاین از طریق '+provLabel(cfg.p)+' فعال شد! لینک اتصال را یک‌بار در کانال مدرسه بفرستید');
+        else toast('هیچ سرویس ابری در دسترس نبود؛ روش گیت‌هاب یا هات‌اسپات را امتحان کنید','destructive');});
       break;
     case 'cloud-connect':{const v=((document.getElementById('cloudCode')||{}).value)||'';
       if(!v.trim()){toast('کد ابری را وارد کنید','destructive');break;}
-      toast('در حال اتصال به سرور ابری…');
+      toast('در حال اتصال…');
       Cloud.connect(v,false).then(ok=>{renderAdminTab();if(ok)toast('به سرور ابری متصل شد');});break;}
+    case 'cloud-gh':{
+      const v=((document.getElementById('ghToken')||{}).value||'').trim();
+      if(!v){toast('توکن گیت‌هاب را وارد کنید','destructive');break;}
+      toast('در حال ساخت Gist در گیت‌هاب…');
+      Cloud.connect({p:'gh-new',tk:v},false).then(ok=>{renderAdminTab();
+        if(ok)toast('اتصال ابری از طریق گیت‌هاب برقرار شد! لینک اتصال را در کانال بفرستید');});
+      break;}
     case 'cloud-off':Cloud.disconnect();renderAdminTab();toast('حالت آنلاین قطع شد');break;
     case 'cloud-push':Cloud.push().then(()=>{renderAdminTab();
-      toast(Cloud.status==='live'?'داده‌ها روی سرور ابری ذخیره شد':'ارسال ناموفق بود',Cloud.status==='live'?'':'destructive');});break;
+      toast(Cloud.status==='live'?'داده‌ها روی سرور ابری ذخیره شد':'ارسال ناموفق بود؛ دوباره تلاش می‌شود',Cloud.status==='live'?'':'destructive');});break;
     case 'cloud-pull':Cloud.pull(true).then(()=>{renderAdminTab();toast('بررسی سرور ابری انجام شد');});break;
     case 'cloud-copy':if(!Cloud.cfg){toast('ابتدا حالت آنلاین را فعال کنید','destructive');break;}
       copyText(buildConnectLink(),'لینک اتصال کپی شد — در کانال مدرسه بفرستید');break;
